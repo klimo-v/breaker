@@ -35,7 +35,7 @@ Networks»): пока VPN подключён, macOS не выпускает др
 
 ## Установка
 
-1. Скачайте `Breaker-x.y.z.dmg` из [Releases](https://github.com/sotnikov-nk/Breaker/releases)
+1. Скачайте `Breaker-x.y.z.dmg` из [Releases](https://github.com/klimo-v/breaker/releases)
    и перенесите Breaker в «Программы». Если раньше стоял LeakLock или VPN Guard, служба
    Breaker при установке сама удалит старую и перенесёт настройки; старое приложение
    удалите вручную.

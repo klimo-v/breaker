@@ -609,13 +609,13 @@ final class HTTPAndPFParseTests: XCTestCase {
     func testParseLatestRelease() {
         func json(tag: String = "v0.4.4", url: String, prerelease: Bool = false) -> Data {
             Data("""
-            {"tag_name": "\(tag)", "html_url": "https://github.com/sotnikov-nk/Breaker/releases/tag/\(tag)",
+            {"tag_name": "\(tag)", "html_url": "https://github.com/klimo-v/breaker/releases/tag/\(tag)",
              "draft": false, "prerelease": \(prerelease),
-             "assets": [{"name": "notes.txt", "browser_download_url": "https://github.com/sotnikov-nk/Breaker/releases/download/\(tag)/notes.txt"},
+             "assets": [{"name": "notes.txt", "browser_download_url": "https://github.com/klimo-v/breaker/releases/download/\(tag)/notes.txt"},
                         {"name": "Breaker-0.4.4.dmg", "browser_download_url": "\(url)"}]}
             """.utf8)
         }
-        let good = "https://github.com/sotnikov-nk/Breaker/releases/download/v0.4.4/Breaker-0.4.4.dmg"
+        let good = "https://github.com/klimo-v/breaker/releases/download/v0.4.4/Breaker-0.4.4.dmg"
         let release = Updates.parseLatestRelease(json(url: good))
         XCTAssertEqual(release?.version, "0.4.4")
         XCTAssertEqual(release?.dmgURL.absoluteString, good)

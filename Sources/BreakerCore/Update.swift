@@ -9,7 +9,7 @@ public struct ReleaseInfo: Equatable {
 }
 
 public enum Updates {
-    public static let repository = "sotnikov-nk/Breaker"
+    public static let repository = "klimo-v/breaker"
     public static let latestReleaseAPI = URL(string: "https://api.github.com/repos/\(repository)/releases/latest")!
 
     private struct GitHubRelease: Decodable {
